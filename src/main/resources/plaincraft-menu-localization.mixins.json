@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "package": "local.plaincraftmenulocalization.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "KerriaSodiumEntrypointMixin",
+    "SodiumExtraConfigMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

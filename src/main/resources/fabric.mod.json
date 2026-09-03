@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft-menu-localization",
+  "version": "0.1.6-local",
+  "name": "PlainCraft 菜单汉化补丁",
+  "description": "为整合包内缺失中文的设置、配置和菜单界面补充简体中文翻译，并优先保留 CHS 精修资源包词条。",
+  "authors": [
+    "PlainCraft local"
+  ],
+  "environment": "client",
+  "license": "ARR",
+  "mixins": [
+    "plaincraft-menu-localization.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1"
+  }
+}
