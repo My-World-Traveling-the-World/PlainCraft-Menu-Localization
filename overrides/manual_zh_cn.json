@@ -1136,5 +1136,5 @@
   "plaincraft.streams.runtime_radius.tooltip": "游玩时以低优先级在玩家周围维持河流规划。可设置 0 至 512 个区块。",
   "plaincraft.streams.loading_progress.title": "正在预热河网",
   "plaincraft.streams.loading_progress.summary": "河网预热：%s / %s 个区域（%s%%）",
-  "plaincraft.streams.loading_progress.detail": "已缓存：%s | 构建并发：%s | 耗时：%s 秒"
+  "plaincraft.streams.loading_progress.detail": "已缓存：%s | 活跃板块任务：%s / 上限 %s"
 }

@@ -74,7 +74,7 @@ foreach ($property in $language.PSObject.Properties) {
     $packagedLanguage[[string]$property.Name] = [string]$property.Value
 }
 $translationKeyCount = $packagedLanguage.Count
-if ($translationKeyCount -eq 0 -or $suppressedConflictCount -eq 0) {
+if ($preferredKeys.Count -eq 0 -or $translationKeyCount -eq 0) {
     throw "Preferred-pack filtering produced an unexpected result: packaged=$translationKeyCount suppressed=$suppressedConflictCount"
 }
 
